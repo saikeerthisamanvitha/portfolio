@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Orbitron:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌙 DARK MODE (DEFAULT) */
+@layer base {
+  :root {
+    --background: 213 58% 11%;
+    --foreground: 0 0% 100%;
+
+    --card: 213 55% 14%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 213 55% 14%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 187 100% 50%;
+    --primary-foreground: 213 58% 8%;
+
+    --secondary: 213 40% 20%;
+    --secondary-foreground: 187 60% 75%;
+
+    --muted: 213 35% 18%;
+    --muted-foreground: 187 25% 60%;
+
+    --accent: 187 100% 35%;
+    --accent-foreground: 213 58% 8%;
+
+    --border: 187 60% 20%;
+    --input: 187 50% 18%;
+    --ring: 187 100% 50%;
+
+    --sidebar-background: 213 55% 8%;
+    --sidebar-foreground: 187 60% 75%;
+  }
+}
+
+/* ☀️ LIGHT MODE */
+@layer base {
+  body.light {
+    --background: 0 0% 100%;
+    --foreground: 213 58% 10%;
+
+    --card: 0 0% 95%;
+    --card-foreground: 213 58% 10%;
+
+    --popover: 0 0% 95%;
+    --popover-foreground: 213 58% 10%;
+
+    --primary: 187 100% 40%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 0 0% 90%;
+    --secondary-foreground: 213 58% 20%;
+
+    --muted: 0 0% 92%;
+    --muted-foreground: 213 20% 40%;
+
+    --accent: 187 80% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --border: 0 0% 85%;
+    --input: 0 0% 90%;
+    --ring: 187 100% 40%;
+
+    --sidebar-background: 0 0% 96%;
+    --sidebar-foreground: 213 58% 20%;
+  }
+}
+
+/* COMMON BASE */
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-rajdhani;
+    overflow-x: hidden;
+  }
+}
+
+/* UTILITIES */
+@layer utilities {
+  .font-rajdhani {
+    font-family: 'Inter', sans-serif;
+  }
+}
